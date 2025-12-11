@@ -1,0 +1,76 @@
+﻿<Page x:Class="wpf12newest.Pages.UserProfilePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:local="clr-namespace:wpf12newest.Pages"
+      xmlns:converters="clr-namespace:wpf12newest.Converters"
+      mc:Ignorable="d"
+      Background="#FFF8F8FC">
+    <Page.Resources>
+        <converters:PhoneNumberConverterI x:Key="Phone"/>
+    </Page.Resources>
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+
+        <TextBlock Text="Профиль пользователя"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Margin="0 0 0 20"/>
+
+        <StackPanel Grid.Row="1">
+
+
+            <GroupBox Header="Основная информация">
+                <StackPanel Margin="10">
+                    <TextBlock Text="{Binding User.Name}" FontSize="18" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding User.Login}" />
+                    <TextBlock Text="{Binding User.Email}" />
+                    <TextBlock Text="{Binding User.CreatedAt, StringFormat='Дата создания: {0:dd.MM.yyyy HH:mm}'}"/>
+                    <TextBlock Text="{Binding User.Role.Title, StringFormat='Роль: {0}'}"/>
+                </StackPanel>
+            </GroupBox>
+
+
+            <GroupBox Header="Профиль">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Аватар" HorizontalAlignment="Center" FontWeight="Bold"/>
+                    <Image Source="{Binding User.UserProfile.AvatarUrl}" Width="150" Height="150" Margin="0,10,0,10"/>
+                    <TextBlock Text="{Binding User.UserProfile.Phone, StringFormat='Номер: {0}',Converter={StaticResource Phone}}"/>
+                    <TextBlock Text="{Binding User.UserProfile.Bio, StringFormat='О себе: {0}'}"
+                               TextWrapping="Wrap"/>
+                </StackPanel>
+            </GroupBox>
+
+
+            <GroupBox Header="Группы, в которых состоит пользователь">
+                <ListView ItemsSource="{Binding User.UserInterestGroups}">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="5">
+                                <TextBlock Text="{Binding InterestGroup.Title}"
+                                           FontWeight="Bold"/>
+                                <TextBlock Text="{Binding JoinedAt, StringFormat='Вступил: {0:dd.MM.yyyy}'}"/>
+                                <TextBlock Text="{Binding IsModerator, StringFormat='Модератор: {0}'}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </GroupBox>
+
+        </StackPanel>
+
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right"  Margin="0 20 0 0">
+            <Button Content="Изменить" Width="120" Click="Edit_Click"/>
+            <Button Content="Назад" Width="120" Click="Back_Click"/>
+        </StackPanel>
+
+    </Grid>
+</Page>

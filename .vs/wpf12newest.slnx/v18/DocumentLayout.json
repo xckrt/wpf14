@@ -1,0 +1,382 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\userprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\userprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\userprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\userprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\migrations\\20251130122055_roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\migrations\\20251130122055_roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\groupmemberspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\groupmemberspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\roleuserspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\roleuserspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\groupmemberspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\groupmemberspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\models\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\models\\userinterestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\userlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\userlistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\userlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\userlistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\userformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\pages\\userformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\validation\\roleselectedrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\validation\\roleselectedrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\services\\groupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\services\\groupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\services\\userinterestgroupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\services\\userinterestgroupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\models\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\models\\interestgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|c:\\users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\converters\\phoneconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0485BA87-3012-4473-46CE-AD091CA34853}|wpf12newest\\wpf12newest.csproj|solutionrelative:wpf12newest\\converters\\phoneconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "wpf12newest\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T04:20:10.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251130122055_Roles.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Migrations\\20251130122055_Roles.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Migrations\\20251130122055_Roles.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Migrations\\20251130122055_Roles.cs",
+              "RelativeToolTip": "wpf12newest\\Migrations\\20251130122055_Roles.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T04:18:54.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\UserProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserProfilePage.xaml.cs",
+              "RelativeToolTip": "wpf12newest\\Pages\\UserProfilePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:29:47.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserListPage.xaml",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\UserListPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserListPage.xaml",
+              "RelativeToolTip": "wpf12newest\\Pages\\UserListPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T15:55:35.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserProfilePage.xaml",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\UserProfilePage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserProfilePage.xaml",
+              "RelativeToolTip": "wpf12newest\\Pages\\UserProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T15:29:48.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Models\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\UserProfile.cs",
+              "RelativeToolTip": "wpf12newest\\Models\\UserProfile.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:30:07.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoleUsersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\RoleUsersPage.xaml.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\RoleUsersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\RoleUsersPage.xaml.cs",
+              "RelativeToolTip": "wpf12newest\\Pages\\RoleUsersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:55:58.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GroupMembersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\GroupMembersPage.xaml.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\GroupMembersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\GroupMembersPage.xaml.cs",
+              "RelativeToolTip": "wpf12newest\\Pages\\GroupMembersPage.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAzwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T04:08:29.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GroupMembersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\GroupMembersPage.xaml",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\GroupMembersPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\GroupMembersPage.xaml",
+              "RelativeToolTip": "wpf12newest\\Pages\\GroupMembersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-11T04:06:17.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserFormPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\UserFormPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserFormPage.xaml.cs",
+              "RelativeToolTip": "wpf12newest\\Pages\\UserFormPage.xaml.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAQwDIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:51:11.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserListPage.xaml.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\UserListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserListPage.xaml.cs",
+              "RelativeToolTip": "wpf12newest\\Pages\\UserListPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:39:46.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserInterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\UserInterestGroup.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Models\\UserInterestGroup.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\UserInterestGroup.cs",
+              "RelativeToolTip": "wpf12newest\\Models\\UserInterestGroup.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:26.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserFormPage.xaml",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserFormPage.xaml",
+              "RelativeDocumentMoniker": "wpf12newest\\Pages\\UserFormPage.xaml",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Pages\\UserFormPage.xaml",
+              "RelativeToolTip": "wpf12newest\\Pages\\UserFormPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-08T15:49:07.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\UserService.cs",
+              "RelativeToolTip": "wpf12newest\\Services\\UserService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwEIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:38:04.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GroupsService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\GroupsService.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Services\\GroupsService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\GroupsService.cs",
+              "RelativeToolTip": "wpf12newest\\Services\\GroupsService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:40:14.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Services\\RoleService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\RoleService.cs",
+              "RelativeToolTip": "wpf12newest\\Services\\RoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:38:50.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoleSelectedRule.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Validation\\RoleSelectedRule.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Validation\\RoleSelectedRule.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Validation\\RoleSelectedRule.cs",
+              "RelativeToolTip": "wpf12newest\\Validation\\RoleSelectedRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:43:26.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserInterestGroupsService.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\UserInterestGroupsService.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Services\\UserInterestGroupsService.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Services\\UserInterestGroupsService.cs",
+              "RelativeToolTip": "wpf12newest\\Services\\UserInterestGroupsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:38:50.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PhoneConverter.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Converters\\PhoneConverter.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Converters\\PhoneConverter.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Converters\\PhoneConverter.cs",
+              "RelativeToolTip": "wpf12newest\\Converters\\PhoneConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:32:18.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\User.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\User.cs",
+              "RelativeToolTip": "wpf12newest\\Models\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T04:21:17.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "InterestGroup.cs",
+              "DocumentMoniker": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\InterestGroup.cs",
+              "RelativeDocumentMoniker": "wpf12newest\\Models\\InterestGroup.cs",
+              "ToolTip": "C:\\Users\\xckrt\\source\\repos\\wpf12newest\\wpf12newest\\Models\\InterestGroup.cs",
+              "RelativeToolTip": "wpf12newest\\Models\\InterestGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T15:35:23.415Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

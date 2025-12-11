@@ -1,0 +1,47 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- PRIMARY -->
+    <SolidColorBrush x:Key="Primary" Color="#FFB1C3"/>
+    <SolidColorBrush x:Key="OnPrimary" Color="#551D2E"/>
+    <SolidColorBrush x:Key="PrimaryContainer" Color="#713344"/>
+    <SolidColorBrush x:Key="OnPrimaryContainer" Color="#FFD9E0"/>
+
+    <!-- SECONDARY -->
+    <SolidColorBrush x:Key="Secondary" Color="#E4BDC4"/>
+    <SolidColorBrush x:Key="OnSecondary" Color="#43292F"/>
+    <SolidColorBrush x:Key="SecondaryContainer" Color="#5B3F45"/>
+    <SolidColorBrush x:Key="OnSecondaryContainer" Color="#FFD9E0"/>
+
+    <!-- TERTIARY -->
+    <SolidColorBrush x:Key="Tertiary" Color="#EDBE92"/>
+    <SolidColorBrush x:Key="OnTertiary" Color="#462A09"/>
+    <SolidColorBrush x:Key="TertiaryContainer" Color="#60401E"/>
+    <SolidColorBrush x:Key="OnTertiaryContainer" Color="#FFDCBE"/>
+
+    <!-- ERROR -->
+    <SolidColorBrush x:Key="Error" Color="#FFB4AB"/>
+    <SolidColorBrush x:Key="OnError" Color="#690005"/>
+    <SolidColorBrush x:Key="ErrorContainer" Color="#93000A"/>
+    <SolidColorBrush x:Key="OnErrorContainer" Color="#FFDAD6"/>
+
+    <!-- BACKGROUND / SURFACE -->
+    <SolidColorBrush x:Key="Background" Color="#191113"/>
+    <SolidColorBrush x:Key="OnBackground" Color="#EFDEE0"/>
+
+    <SolidColorBrush x:Key="Surface" Color="#191113"/>
+    <SolidColorBrush x:Key="OnSurface" Color="#EFDEE0"/>
+
+    <SolidColorBrush x:Key="SurfaceVariant" Color="#514346"/>
+    <SolidColorBrush x:Key="OnSurfaceVariant" Color="#D6C2C5"/>
+
+    <!-- OUTLINE -->
+    <SolidColorBrush x:Key="Outline" Color="#9E8C8F"/>
+    <SolidColorBrush x:Key="OutlineVariant" Color="#514346"/>
+
+    <!-- MISC -->
+    <SolidColorBrush x:Key="Scrim" Color="#000000"/>
+    <SolidColorBrush x:Key="InverseSurface" Color="#EFDEE0"/>
+    <SolidColorBrush x:Key="InverseOnSurface" Color="#382E30"/>
+    <SolidColorBrush x:Key="InversePrimary" Color="#8D4A5B"/>
+</ResourceDictionary>

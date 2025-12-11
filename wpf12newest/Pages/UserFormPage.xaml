@@ -1,0 +1,142 @@
+﻿<Page x:Class="wpf12newest.Pages.UserFormPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:wpf12newest.Pages"
+      xmlns:service="clr-namespace:wpf12newest.Services"
+      xmlns:validation="clr-namespace:wpf12newest.Validation"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      mc:Ignorable="d"
+      MinHeight="1039" Width="Auto"
+      Title="UserFormPage">
+
+
+    <Page.Resources>
+        <service:RoleService x:Key="roleService"/>
+    </Page.Resources>
+
+    <Grid Background="{DynamicResource BackgroundForm}" HorizontalAlignment="Center">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Border Grid.Column="0" CornerRadius="6" BorderBrush="{DynamicResource BorderColor}" Background="{DynamicResource CardBackground}" BorderThickness="4">
+            <StackPanel>
+                <StackPanel>
+                    <TextBox materialDesign:HintAssist.Hint="Логин *" materialDesign:TextFieldAssist.HasClearButton="True">
+                        <TextBox.Text>
+                            <Binding Path="Login" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <validation:LoginValidationRule ValidatesOnTargetUpdated="True"/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <StackPanel>
+                    <TextBox materialDesign:HintAssist.Hint="Имя *" materialDesign:TextFieldAssist.HasClearButton="True">
+                        <TextBox.Text>
+                            <Binding Path="Name" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <validation:IsNullOrEmptyRule ValidatesOnTargetUpdated="True"/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <StackPanel>
+                    <TextBox materialDesign:HintAssist.Hint="Email *" materialDesign:TextFieldAssist.HasClearButton="True">
+                        <TextBox.Text>
+                            <Binding Path="Email" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <validation:EmailValidationRule ValidatesOnTargetUpdated="True"/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <StackPanel>
+                    <TextBox materialDesign:HintAssist.Hint="Пароль *" materialDesign:TextFieldAssist.HasClearButton="True">
+                        <TextBox.Text>
+                            <Binding Path="Password" UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <validation:PasswordValidationRule ValidatesOnTargetUpdated="True"/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </TextBox.Text>
+                    </TextBox>
+                </StackPanel>
+                <StackPanel>
+                    <ComboBox 
+                        ItemsSource="{Binding Source={StaticResource roleService}, Path=Roles}" 
+                              DisplayMemberPath="Title" 
+                              SelectedValuePath="RoleId">
+                        <ComboBox.SelectedValue>
+                            <Binding Path="RoleId"
+                                     UpdateSourceTrigger="PropertyChanged">
+                                <Binding.ValidationRules>
+                                    <validation:RoleSelectedRule ValidatesOnTargetUpdated="True" ValidationStep="UpdatedValue"/>
+                                </Binding.ValidationRules>
+                            </Binding>
+                        </ComboBox.SelectedValue>
+                    </ComboBox>
+                </StackPanel>
+                <Border BorderBrush="{DynamicResource BorderColor}" BorderThickness="0,1,0,0">
+                    <StackPanel>
+                        <TextBlock Text="Профиль" FontSize="16" FontWeight="Bold" Foreground="{DynamicResource PrimaryColor}"/>
+                        <StackPanel>
+                            <Button Content="Выбрать фото" Width="140" Click="PickAvatar_Click"/>
+                            <TextBlock Text="{Binding UserProfile.AvatarUrl}"
+                                       VerticalAlignment="Center"
+                                       Foreground="Gray"/>
+                        </StackPanel>
+                        <StackPanel>
+                            <TextBox materialDesign:HintAssist.Hint="Телефон" materialDesign:TextFieldAssist.HasClearButton="True">
+                                <TextBox.Text>
+                                    <Binding Path="UserProfile.Phone" UpdateSourceTrigger="PropertyChanged">
+                                        <Binding.ValidationRules>
+                                            <validation:IsPhoneNumberRule/>
+                                        </Binding.ValidationRules>
+                                    </Binding>
+                                </TextBox.Text>
+                            </TextBox>
+                        </StackPanel>
+                        <StackPanel>
+                            <DatePicker materialDesign:HintAssist.Hint="Дата рождения">
+                                <DatePicker.SelectedDate>
+                                    <Binding Path="UserProfile.Birthday" UpdateSourceTrigger="PropertyChanged">
+                                        <Binding.ValidationRules>
+                                            <validation:DateValidationRule/>
+                                        </Binding.ValidationRules>
+                                    </Binding>
+                                </DatePicker.SelectedDate>
+                            </DatePicker>
+                        </StackPanel>
+                        <StackPanel>
+                            <TextBox materialDesign:HintAssist.Hint="Биография" 
+                                     materialDesign:TextFieldAssist.HasClearButton="True" 
+                                     AcceptsReturn="True" 
+                                     TextWrapping="Wrap" 
+                                     Height="60" 
+                                     VerticalScrollBarVisibility="Auto">
+                                <TextBox.Text>
+                                    <Binding Path="UserProfile.Bio" UpdateSourceTrigger="PropertyChanged">
+                                        <Binding.ValidationRules>
+                                            <validation:IsNullOrEmptyRule/>
+                                        </Binding.ValidationRules>
+                                    </Binding>
+                                </TextBox.Text>
+                            </TextBox>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+                
+                <StackPanel Grid.ColumnSpan="2"  Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20">
+                    <Button Click="Save_Click" Content="Сохранить" Margin="0,0,10,0"/>
+                    <Button Click="Back_Click" Content="Назад"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

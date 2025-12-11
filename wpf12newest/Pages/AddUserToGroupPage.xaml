@@ -1,0 +1,25 @@
+﻿<Page x:Class="wpf12newest.Pages.AddUserToGroupPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Добавить участника">
+
+    <Grid Margin="20">
+        <StackPanel>
+
+            <ComboBox ItemsSource="{Binding Users}"
+                      DisplayMemberPath="Name"
+                      SelectedItem="{Binding SelectedUser}"
+                      Margin="0 10"/>
+
+            <DatePicker SelectedDate="{Binding SelectedDate}" Margin="0 10"/>
+
+            <CheckBox Content="Модератор" IsChecked="{Binding IsModerator}" Margin="0 10"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+                <Button Content="Добавить" Click="Add_Click" Margin="5"/>
+                <Button Content="Назад" Click="Back_Click" Margin="5"/>
+            </StackPanel>
+
+        </StackPanel>
+    </Grid>
+</Page>

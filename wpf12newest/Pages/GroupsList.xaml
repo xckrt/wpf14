@@ -1,0 +1,35 @@
+﻿<Page x:Class="wpf12newest.Pages.GroupsList"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:local="clr-namespace:wpf12newest.Pages"
+      Title="Группы">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0 0 0 10">
+            <Button Content="Добавить" Click="Add_Click" Style="{StaticResource MaterialDesignRaisedButton}" />
+            <Button Content="Редактировать" Margin="10 0 0 0" Click="Edit_Click" Style="{StaticResource MaterialDesignRaisedButton}" />
+            <Button Content="Удалить" Margin="10 0 0 0" Click="Remove_Click" Style="{StaticResource MaterialDesignRaisedButton}" />
+            <Button Content="Участники" Margin="10 0 0 0" Click="Members_Click" Style="{StaticResource MaterialDesignRaisedButton}" />
+            <Button Content="Назад" Margin="10 0 0 0" Click="Back_Click" Style="{StaticResource MaterialDesignRaisedButton}" />
+        </StackPanel>
+
+        <ListView Grid.Row="1"
+                  ItemsSource="{Binding service.Groups}"
+                  SelectedItem="{Binding SelectedGroup}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Margin="5">
+                        <TextBlock Text="{Binding Title, StringFormat='Название: {0}'}"/>
+                        <TextBlock Text="{Binding Description, StringFormat='Описание: {0}'}"/>
+                        <TextBlock Text="{Binding Memberships.Count, StringFormat='Участников: {0}'}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</Page>
